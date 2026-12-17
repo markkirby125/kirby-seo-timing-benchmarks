@@ -40,4 +40,4 @@
 
 ## 3.5 Interaction with Telemetry Thresholds
 
-Stall detection instrumentation (GSC exports, threshold alerts at the Matrix boundaries) is implemented in `../../kirby-seo-telemetry/SKILL.md` Module 12. This reference defines *what* the thresholds mean and *which class* of failure they indicate; telemetry defines *how* they are monitored and alerted.
+Stall detection instrumentation (GSC exports, threshold alerts at the Matrix boundaries) is implemented in `../../kirby-seo-telemetry/SKILL.md` Module 12. This reference defines *what* the thresholds mean and *which class* of failure they indicate; telemetry defines *how* they are monitored and alerted. For post-core-update drops, clear this Reference 03 `Crawled` vs. `Discovered - currently not indexed` gate alongside the holiday/YoY baseline controls in `../../kirby-seo-telemetry/SKILL.md` Module 16 §16.1 before attributing losses to core-update reassessment.
